@@ -58,4 +58,4 @@ There are many ways to define constants. Numerical values can be passed in decim
 
 **Registers** can be referred to by their name or number, but _must_ be preceded by $.
 
-Symbols can be preceded by the `%hi` and `%lo` operators. For example, `lui $t0, %hi(str)` loads the high 16 bits of `str` into `$t0`.
+**Symbols** can be preceded by the `%hi` and `%lo` operators. For example, `lui $t0, %hi(str)` loads the high 16 bits of `str` into `$t0`.

@@ -11,6 +11,7 @@ Directives are used by the preprocessor and assembler to structure the program. 
 - `.ktext` : puts the following code in the kernel text segment
 - `.macro <name> <%arguments>` : defines a function macro. Arguments must begin with %. The following lines until the `.end_macro` directive will be inserted whenever the macro is invoked, with the arguments substituted.
 - `.end_macro` : see .macro
+- `.text` : puts the following code in the text segment. The assembler assumes code is in this segment unless another directive is provided
 
 The file `pseudo.asm` in the root directory contains examples of how to use the `.define, .eqv, .macro` directives.
 

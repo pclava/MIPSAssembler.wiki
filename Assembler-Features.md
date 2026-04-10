@@ -60,4 +60,4 @@ There are many ways to define constants. Numerical values can be passed in decim
 
 **Symbols** can be preceded by the `%hi` and `%lo` operators. For example, `lui $t0, %hi(str)` loads the high 16 bits of `str` into `$t0`.
 
-The `%hi` and `%lo` operators can similarly be used with **numerical constants**. For example, `addiu   $t0, $0, %lo(0x247F8DB1)` adds the low 16 bits (0x8DB1) to `$0` and puts the result in `$t0`.
+The `%hi` and `%lo` operators can similarly be used with **numerical constants**. For example, `addiu $t0, $0, %lo(0x247F8DB1)` adds the low 16 bits (0x8DB1) to `$0` and puts the result in `$t0`.

@@ -52,7 +52,7 @@ syscall
 
 # Constants and Identifiers
 There are many ways to define constants. Numerical values can be passed in decimal or hexadecimal (with the `0x` prefix). Using double quotes, you can pass a numerical value by its character, such as "H" for the value 72. This also allows for the following escape sequences:
-- `\xxx` for octal numbers where
+- `\---` for octal numbers (3 digits)
 - `\X--` for hexadecimal numbers
 - `\a, \b, \f, \n, \r, \t, \", \'`
 
